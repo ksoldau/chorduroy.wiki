@@ -18,7 +18,7 @@ This is just for our implementation of each note. It's not strictly related to m
 * minor third (m3) = 3 half steps
 * major third (M3) = 4 half steps
 * diminished fifth (d5) = 6 half steps
-* perfect fifth (P5) = 7 half steps 
+* perfect fifth (P5) = 7 half steps
 * minor sixth (m6) = 8 half steps 
 
 ## Triad Chords: diminished, minor, major, augmented
