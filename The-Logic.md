@@ -2,15 +2,15 @@
 * A  | 1
 * A# | 1.5
 * B  | 2
-* C  | 2
-* C# | 2
-* D  | 2
-* D# | 2
-* E  | 2
-* F  | 2
-* F# | 2
-* G  | 2
-* G# | 2
+* C  | 2.5
+* C# | 3
+* D  | 3.5
+* D# | 4
+* E  | 4.5
+* F  | 5
+* F# | 5.5
+* G  | 6
+* G# | 6.5
 
 - major third = 4 half steps
 - minor third = three half steps
