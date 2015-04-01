@@ -13,6 +13,7 @@ This is just for our implementation of each note. It's not strictly related to m
 * F  | 4
 * F# | 4.5
 * G  | 5
+
 * G# | 5.5
 
 * minor third (m3) = 3 half steps
