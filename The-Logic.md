@@ -1,5 +1,5 @@
 ####How we're relating numbers to notes: 
-* A  | 1
+* A  || 1
 * A# | 1.5
 * B  | 2
 * C  | 2.5
