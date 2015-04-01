@@ -1,7 +1,16 @@
 ####How we're relating numbers to notes: 
-`A   A#   B   C    C#    D    D#    E    F    F#   G   G#`  
-`1   1.5  2  2.5   3    3.5    4   4.5   5   5.5   6   6.5`
-
+* A  | 1
+* A# | 1.5
+* B  | 2
+* C  | 2
+* C# | 2
+* D  | 2
+* D# | 2
+* E  | 2
+* F  | 2
+* F# | 2
+* G  | 2
+* G# | 2
 
 - major third = 4 half steps
 - minor third = three half steps
