@@ -15,12 +15,12 @@ This is just for our implementation of each note. It's not strictly related to m
 * G  | 5
 * G# | 5.5  
 
-
-* minor third (m3) = 3 half steps
-* major third (M3) = 4 half steps
-* diminished fifth (d5) = 6 half steps
-* perfect fifth (P5) = 7 half steps
-* minor sixth (m6) = 8 half steps 
+The intervals (1 semitone = 0.5 for our logic)
+* minor third (m3) = 3 semitones
+* major third (M3) = 4 semitones
+* diminished fifth (d5) = 6 semitones
+* perfect fifth (P5) = 7 semitones
+* minor sixth (m6) = 8 semitones 
 
 ## Triad Chords: diminished, minor, major, augmented
 * diminished = two minor thirds 
